@@ -1,0 +1,153 @@
+/* Green & White-Green Bootstrap 5 Theme for RP Musanze College - RP/FYP Portal */
+
+:root {
+  --rp-green: #157347;
+  --rp-green-dark: #115c39;
+  --rp-white-green: #f0f9f4;
+  --rp-soft-mint: #e3f4ea;
+  --rp-border-mint: #cde7d8;
+}
+
+/* Soft white-green background across the entire system */
+body {
+  background-color: var(--rp-white-green);
+}
+
+/* Green menu bar with white border and clean bold styled white words */
+.bg-rp-green {
+  background-color: var(--rp-green);
+}
+
+.rp-navbar {
+  border: 10px solid #ffffff;
+}
+
+.rp-navbar .navbar-brand {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.rp-navbar .nav-link {
+  color: #ffffff !important;
+  background-color: transparent !important;
+  border: 1.5px solid #ffffff;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.3px;
+  padding: 4px 10px;
+  margin: 2px 3px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.rp-navbar .nav-link:hover,
+.rp-navbar .nav-link:focus {
+  background-color: #ffffff !important;
+  color: var(--rp-green) !important;
+}
+
+.rp-navbar .navbar-toggler {
+  border: 10px solid #ffffff;
+}
+
+.text-rp-green {
+  color: var(--rp-green);
+}
+
+/* Override Bootstrap primary buttons & focus rings to match the green theme */
+.btn-primary {
+  --bs-btn-bg: #157347;
+  --bs-btn-border-color: #157347;
+  --bs-btn-hover-bg: #115c39;
+  --bs-btn-hover-border-color: #115c39;
+  --bs-btn-active-bg: #0f5132;
+  --bs-btn-active-border-color: #0f5132;
+  --bs-btn-disabled-bg: #157347;
+  --bs-btn-disabled-border-color: #157347;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #157347;
+  --bs-btn-border-color: #157347;
+  --bs-btn-hover-bg: #157347;
+  --bs-btn-hover-border-color: #157347;
+  --bs-btn-active-bg: #115c39;
+  --bs-btn-active-border-color: #115c39;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #75b798;
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.22);
+}
+
+/* Cards & tables sit cleanly on the white-green background */
+.card {
+  border: 1px solid var(--rp-border-mint) !important;
+}
+
+.table thead th {
+  background-color: var(--rp-soft-mint);
+  color: #0f5132;
+}
+
+/* Chat / interaction bubbles between Student and Supervisor */
+.message-student {
+  background-color: #f3fbf6;
+  border-left: 4px solid #198754;
+}
+
+.message-supervisor {
+  background-color: #e6f5ec;
+  border-left: 4px solid #0f5132;
+}
+
+/* Rounded square icon buttons for Edit (blue) and Delete (red) */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-icon:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-icon-edit {
+  background-color: #0d6efd;
+}
+
+.btn-icon-edit:hover,
+.btn-icon-edit:focus {
+  background-color: #0b5ed7;
+}
+
+.btn-icon-delete {
+  background-color: #dc3545;
+}
+
+.btn-icon-delete:hover,
+.btn-icon-delete:focus {
+  background-color: #bb2d3b;
+}
+
+.btn-icon-view {
+  background-color: var(--rp-green);
+}
+
+.btn-icon-view:hover,
+.btn-icon-view:focus {
+  background-color: var(--rp-green-dark);
+}
